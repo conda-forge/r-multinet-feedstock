@@ -3,7 +3,7 @@
 
 package:
   name: r-multinet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 732128032fb9d2ef6b04d9577553eb08b5dbe7078a3681b1c4a53f0edb07039a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
